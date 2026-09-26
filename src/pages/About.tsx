@@ -71,6 +71,11 @@ export default function About() {
                 <p>
                   Acquire OPD was founded to become a true growth partner for hospital leadership. We begin by understanding how your hospital operates, identifying bottlenecks, and then designing systems that improve the entire ecosystem—from operations to patient experience and revenue.
                 </p>
+                <div className="pt-2">
+                  <span className="inline-block text-sm font-semibold text-slate-500 bg-slate-100 px-3 py-1.5 rounded-lg border border-slate-200">
+                    AcquireOPD is a subsidiary of Sulegai Mobile Apps Private Limited.
+                  </span>
+                </div>
               </div>
             </motion.div>
 

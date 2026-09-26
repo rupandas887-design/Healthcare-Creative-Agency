@@ -286,19 +286,20 @@ Thank you.`;
                   </div>
                   <div>
                     <h3 className="font-bold text-slate-900 mb-1">Office</h3>
+                    <p className="text-xs text-primary-600 font-semibold mb-1">
+                      AcquireOPD is a subsidiary of Sulegai Mobile Apps Private Limited.
+                    </p>
                     <a 
-                      href="https://www.google.com/maps/search/?api=1&query=Acquire+OPD,+1704,+17th+Cross+Rd,+Govindaraja+Nagar+Ward,+MC+Layout,+Vijayanagar,+Bengaluru,+Karnataka+560040"
+                      href="https://www.google.com/maps/search/?api=1&query=No.+745,+10th+Main+Rd,+3rd+Block,+3rd+Stage,+Basaveshwar+Nagar,+Bengaluru,+Karnataka+560079"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-slate-500 text-sm leading-relaxed hover:text-primary-600 transition-colors block"
                     >
-                      Acquire OPD <br />
-                      1704, 17th Cross Rd, <br />
-                      Govindaraja Nagar Ward, <br />
-                      MC Layout, <br />
-                      Vijayanagar, <br />
+                      No. 745, 10th Main Rd, <br />
+                      3rd Block, 3rd Stage, <br />
+                      Basaveshwar Nagar, <br />
                       Bengaluru, <br />
-                      Karnataka 560040
+                      Karnataka 560079
                     </a>
                   </div>
                 </div>

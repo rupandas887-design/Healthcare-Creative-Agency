@@ -71,9 +71,14 @@ export default function TermsConditions() {
             className="space-y-12 text-slate-700 leading-relaxed"
           >
             {/* Introduction block */}
-            <div className="prose prose-slate max-w-none">
+            <div className="prose prose-slate max-w-none space-y-4">
+              <div className="p-4 bg-primary-50/70 border border-primary-100 rounded-2xl text-slate-700 text-sm font-medium">
+                <p>
+                  <strong>AcquireOPD is a subsidiary of Sulegai Mobile Apps Private Limited.</strong>
+                </p>
+              </div>
               <p className="text-lg text-slate-600 font-medium">
-                Welcome to Acquire OPD. These Terms & Conditions ("Terms", "Agreement") govern your access to and use of the website located at <a href="/" className="text-primary-600 hover:underline">https://acquireopd.com/</a> (the "Site") and any free digital growth audits, analysis, consultation materials, and consulting programs managed by us (the "Services").
+                Welcome to Acquire OPD. AcquireOPD is a healthcare growth consultancy initiative operating as a subsidiary of Sulegai Mobile Apps Private Limited. These Terms & Conditions ("Terms", "Agreement") govern your access to and use of the website located at <a href="/" className="text-primary-600 hover:underline">https://acquireopd.com/</a> (the "Site") and any free digital growth audits, analysis, consultation materials, and consulting programs managed by us (the "Services").
               </p>
               <p className="text-slate-600">
                 Please read this Agreement carefully. By entering the Site, filling out submission forms, or clicking any booking action that redirects you to WhatsApp, you represent that you have read, understood, and agree to be bound by these Terms. If you do not agree to these Terms, you must stop using the Site and our Services immediately.
@@ -238,9 +243,11 @@ export default function TermsConditions() {
                     For clear answers regarding our service conditions, website guidelines, or legal liability policies, reach out directly to our team:
                   </p>
                   <div className="space-y-2 text-slate-700">
+                    <p><strong>Brand:</strong> Acquire OPD</p>
+                    <p><strong>Parent Entity:</strong> Sulegai Mobile Apps Private Limited</p>
                     <p><strong>Email:</strong> <a href="mailto:acquireopd@gmail.com" className="text-primary-600 hover:underline font-medium">acquireopd@gmail.com</a></p>
                     <p><strong>Phone / WhatsApp:</strong> +91 94296 93887</p>
-                    <p><strong>Office Address:</strong> Acquire OPD, 1704, 17th Cross Rd, Govindaraja Nagar Ward, MC Layout, Vijayanagar, Bengaluru, Karnataka 560040</p>
+                    <p><strong>Office Address:</strong> No. 745, 10th Main Rd, 3rd Block, 3rd Stage, Basaveshwar Nagar, Bengaluru, Karnataka 560079</p>
                   </div>
                 </div>
               </div>

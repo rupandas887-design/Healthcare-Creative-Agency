@@ -153,6 +153,9 @@ export default function Layout() {
               <p className="text-slate-400 leading-relaxed max-w-sm">
                 Transforming surgeon-owned hospitals into high-performing healthcare brands with measurable business results.
               </p>
+              <p className="text-xs text-slate-500 font-medium leading-relaxed">
+                AcquireOPD is a subsidiary of Sulegai Mobile Apps Private Limited.
+              </p>
               <div className="flex gap-4">
                 {[
                   { name: 'Facebook', icon: Facebook },
@@ -212,13 +215,11 @@ export default function Layout() {
                 <li className="flex gap-3">
                   <MapPin size={20} className="text-primary-500 shrink-0 mt-1" />
                   <span className="text-slate-400 leading-relaxed">
-                    Acquire OPD <br />
-                    1704, 17th Cross Rd, <br />
-                    Govindaraja Nagar Ward, <br />
-                    MC Layout, <br />
-                    Vijayanagar, <br />
+                    No. 745, 10th Main Rd, <br />
+                    3rd Block, 3rd Stage, <br />
+                    Basaveshwar Nagar, <br />
                     Bengaluru, <br />
-                    Karnataka 560040
+                    Karnataka 560079
                   </span>
                 </li>
                 <li className="flex gap-3">
@@ -234,12 +235,17 @@ export default function Layout() {
           </div>
           
           <div className="pt-8 border-t border-slate-800 text-center md:text-left md:flex justify-between items-center">
-            <p className="text-slate-500 text-sm">
-              &copy; {new Date().getFullYear()} Acquire OPD. All Rights Reserved.
-            </p>
+            <div>
+              <p className="text-slate-500 text-sm">
+                &copy; {new Date().getFullYear()} Acquire OPD. All Rights Reserved.
+              </p>
+              <p className="text-xs text-slate-500 mt-1">
+                AcquireOPD is a subsidiary of Sulegai Mobile Apps Private Limited.
+              </p>
+            </div>
             <div className="mt-4 md:mt-0 flex justify-center gap-6 text-sm text-slate-500">
-              <Link to="/privacy-policy" className="hover:text-slate-300">Privacy Policy</Link>
-              <Link to="/terms-conditions" className="hover:text-slate-300">Terms & Conditions</Link>
+              <Link to="/privacy-policy" className="hover:text-slate-300 transition-colors">Privacy Policy</Link>
+              <Link to="/terms-conditions" className="hover:text-slate-300 transition-colors">Terms & Conditions</Link>
             </div>
           </div>
         </div>

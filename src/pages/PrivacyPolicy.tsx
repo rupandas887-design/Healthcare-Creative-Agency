@@ -71,12 +71,17 @@ export default function PrivacyPolicy() {
             className="space-y-12 text-slate-700 leading-relaxed"
           >
             {/* Introduction block */}
-            <div className="prose prose-slate max-w-none">
-              <p className="text-lg text-slate-600 font-medium">
-                Welcome to Acquire OPD (referred to as "we", "us", "our", or "Acquire OPD"). We value your trust and are fully committed to protecting your personal information and corporate data. This Privacy Policy describes how we collect, store, process, protect, and use your information when you visit our website, complete our free audit/consultation forms, communicate with us, or engage our professional hospital growth consulting services.
+            <div className="prose prose-slate max-w-none space-y-4">
+              <div className="p-4 bg-primary-50/70 border border-primary-100 rounded-2xl text-slate-700 text-sm font-medium">
+                <p>
+                  <strong>AcquireOPD is a subsidiary of Sulegai Mobile Apps Private Limited.</strong>
+                </p>
+              </div>
+              <p className="text-lg text-slate-600 font-medium leading-relaxed">
+                Welcome to Acquire OPD (referred to as &quot;we&quot;, &quot;us&quot;, &quot;our&quot;, or &quot;Acquire OPD&quot;). AcquireOPD is a healthcare growth and strategic hospital consulting initiative operating as a subsidiary of Sulegai Mobile Apps Private Limited. We value your trust and are fully committed to protecting the privacy, confidentiality, and security of hospital administrators, surgeons, clinicians, and website visitors.
               </p>
-              <p className="text-slate-600">
-                By accessing our website or providing your details through our services (including submitting form inputs that redirect you to WhatsApp for pre-filled outreach), you consent to the collection and use of your information in accordance with this Privacy Policy.
+              <p className="text-slate-600 leading-relaxed">
+                This Privacy Policy outlines how we collect, handle, process, store, protect, and use your personal and professional information when you visit our website, complete our clinical audits or diagnostic assessments, submit inquiries, or engage our healthcare consulting and patient acquisition advisory services. By accessing our platform, you acknowledge and agree to the practices outlined in this policy.
               </p>
             </div>
 
@@ -88,77 +93,73 @@ export default function PrivacyPolicy() {
                 </div>
                 <div>
                   <h2 className="text-2xl font-display font-bold text-slate-900">1. Information We Collect</h2>
-                  <p className="text-slate-500 text-sm mt-1">What personal data is gathered during your interaction with our brand</p>
+                  <p className="text-slate-500 text-sm mt-1">Personal and professional details gathered during your interaction with Acquire OPD</p>
                 </div>
               </div>
-              <div className="pl-14 space-y-4">
+              <div className="pl-0 sm:pl-14 space-y-4">
                 <p>
-                  To provide our growth audit services and consult with you effectively, we collect details that you voluntarily submit through our online interface:
+                  To deliver precise hospital growth diagnostics and strategic consultation, we collect information that you voluntarily provide to us through forms, assessments, and direct correspondence:
                 </p>
                 <ul className="list-disc pl-5 space-y-2 text-slate-600">
-                  <li><strong>Identity Information:</strong> Your full name and credentials.</li>
-                  <li><strong>Hospital/Clinic Information:</strong> Name of the hospital, organization, or clinical practice you manage or operate.</li>
-                  <li><strong>Contact Details:</strong> Your mobile phone number (with WhatsApp capabilities) and professional email address.</li>
-                  <li><strong>Geographical Information:</strong> Your city or state of practice inside India.</li>
-                  <li><strong>Professional Message:</strong> Particular growth goals, existing OPD volume bottlenecks, or specific help requested in the message block.</li>
-                  <li><strong>Device and Metadata Information:</strong> When you complete our forms, we securely capture your local IP address and browser user-agent to protect our database against malicious submissions and fake robotic activities.</li>
+                  <li><strong>Identity & Professional Details:</strong> Doctor / surgeon name, professional designations, medical specialty, and leadership title.</li>
+                  <li><strong>Hospital & Clinical Facility Information:</strong> Hospital or clinic name, operating bed count, clinical specialties offered, geographic location, and current OPD/surgical volume metrics.</li>
+                  <li><strong>Contact Details:</strong> Official and personal email address, mobile telephone number, and WhatsApp contact details.</li>
+                  <li><strong>Assessment & Consultation Inputs:</strong> Information provided regarding clinical bottlenecks, patient conversion targets, geographic exclusivity eligibility, and strategic roadmap preferences.</li>
+                  <li><strong>Technical & Metadata Information:</strong> IP address, device type, operating system, browser specifications, and referral sources collected automatically during site visits to prevent malicious spam and ensure platform integrity.</li>
                 </ul>
               </div>
             </div>
 
-            {/* 2. How We Use Your Data */}
+            {/* 2. How We Use Information */}
             <div className="border-t border-slate-100 pt-8">
               <div className="flex items-start gap-4 mb-4">
                 <div className="w-10 h-10 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center shrink-0">
                   <Database size={20} />
                 </div>
                 <div>
-                  <h2 className="text-2xl font-display font-bold text-slate-900">2. How We Use Your Data</h2>
-                  <p className="text-slate-500 text-sm mt-1">Our exact purposes for analyzing and maintaining your information</p>
+                  <h2 className="text-2xl font-display font-bold text-slate-900">2. How We Use Information</h2>
+                  <p className="text-slate-500 text-sm mt-1">Our specific purposes for processing and evaluating your data</p>
                 </div>
               </div>
-              <div className="pl-14 space-y-4">
+              <div className="pl-0 sm:pl-14 space-y-4">
                 <p>
-                  Acquire OPD uses the information we collect to run and scale surgical hospital systems. Specifically, your data is used to:
+                  Acquire OPD and Sulegai Mobile Apps Private Limited utilize the collected information strictly for legitimate commercial and consulting purposes:
                 </p>
                 <ul className="list-disc pl-5 space-y-2 text-slate-600">
-                  <li>Assess hospital challenges and generate custom professional growth audit blueprints.</li>
-                  <li>Contact you directly via mobile voice call, email, or secure WhatsApp channels.</li>
-                  <li>Prefill WhatsApp consultation cards to save you time when initializing clinical growth planning with our executive team.</li>
-                  <li>Improve our platform design, service flow, and patient-acquisition strategies.</li>
-                  <li>Provide customer service, answer inquiries, and manage professional client relationships.</li>
-                  <li>Comply with Indian cyber security mandates, anti-spam regulations, and digital records laws.</li>
+                  <li>To diagnose healthcare operational bottlenecks and formulate tailored hospital growth roadmaps.</li>
+                  <li>To verify eligibility for geographical exclusivity across surgeon-owned hospital territories.</li>
+                  <li>To communicate with you directly regarding audit findings, strategic consultation sessions, and inquiries via phone, email, or WhatsApp.</li>
+                  <li>To improve website performance, user experience, and the diagnostic assessment platform.</li>
+                  <li>To maintain administrative records, client accounts, and comply with applicable statutory and regulatory obligations.</li>
                 </ul>
               </div>
             </div>
 
-            {/* 3. Data Security and Storage */}
+            {/* 3. Data Protection & Security */}
             <div className="border-t border-slate-100 pt-8">
               <div className="flex items-start gap-4 mb-4">
                 <div className="w-10 h-10 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center shrink-0">
                   <Lock size={20} />
                 </div>
                 <div>
-                  <h2 className="text-2xl font-display font-bold text-slate-900">3. Data Security & Storage</h2>
-                  <p className="text-slate-500 text-sm mt-1">How we secure your hospital growth details against data leaks</p>
+                  <h2 className="text-2xl font-display font-bold text-slate-900">3. Data Protection & Security</h2>
+                  <p className="text-slate-500 text-sm mt-1">Measures we implement to safeguard your clinical and personal data</p>
                 </div>
               </div>
-              <div className="pl-14 space-y-4">
+              <div className="pl-0 sm:pl-14 space-y-4">
                 <p>
-                  Your security is our primary focus. We apply robust security frameworks to prevent unauthorized access, manipulation, alteration, or disclosure of data:
+                  We employ rigorous administrative, physical, and technological safeguards to defend your data against unauthorized access, loss, alteration, or disclosure:
                 </p>
                 <ul className="list-disc pl-5 space-y-2 text-slate-600">
-                  <li><strong>SSL Encryption:</strong> All form submission details traveling between your local device and our server are secured with advanced Secure Socket Layer (SSL) encryption protocols.</li>
-                  <li><strong>Cloud Database Security:</strong> Your records are securely stored within a protected cloud database hosted on Supabase, with strictly managed database user credentials, active row-level security (RLS), and secure API authorizations.</li>
-                  <li><strong>Access Controls:</strong> Only authorized Acquire OPD analysts and technology leads have verified credentials to access client submissions for auditing purposes.</li>
+                  <li><strong>Encryption in Transit:</strong> All data transmissions are encrypted using industry-standard TLS/SSL (Transport Layer Security) encryption.</li>
+                  <li><strong>Secure Cloud Infrastructure:</strong> Database records are maintained within enterprise-grade cloud environments featuring Row Level Security (RLS) and encrypted database storage.</li>
+                  <li><strong>Role-Based Access Control:</strong> Access to hospital audit data and client submissions is restricted exclusively to authorized consultants, engineers, and project leads on a strict need-to-know basis.</li>
+                  <li><strong>Continuous Monitoring:</strong> We routinely audit our systems against unauthorized intrusions and cyber vulnerabilities.</li>
                 </ul>
-                <p className="text-slate-500 text-sm">
-                  Please be aware that although we maintain maximum security precautions, no digital communication channel over the open internet is completely impervious to zero-day security gaps. We encourage you to maintain basic computer and browser security controls locally.
-                </p>
               </div>
             </div>
 
-            {/* 4. Cookies & Browser Analytics */}
+            {/* 4. Cookies */}
             <div className="border-t border-slate-100 pt-8">
               <div className="flex items-start gap-4 mb-4">
                 <div className="w-10 h-10 bg-amber-50 text-amber-600 rounded-xl flex items-center justify-center shrink-0">
@@ -166,20 +167,20 @@ export default function PrivacyPolicy() {
                 </div>
                 <div>
                   <h2 className="text-2xl font-display font-bold text-slate-900">4. Cookies & Tracking Technologies</h2>
-                  <p className="text-slate-500 text-sm mt-1">Our policy on browser cookies and digital metrics</p>
+                  <p className="text-slate-500 text-sm mt-1">How cookies and web analytics are applied to optimize your browsing experience</p>
                 </div>
               </div>
-              <div className="pl-14 space-y-4">
+              <div className="pl-0 sm:pl-14 space-y-4">
                 <p>
-                  We utilize cookies to deliver premium user interactions and evaluate performance metrics. Cookies are miniature text files stored on your device that allow our platform to:
+                  Cookies are small data files deposited on your browser to facilitate seamless site operation and insightful performance analytics. We use cookies to:
                 </p>
                 <ul className="list-disc pl-5 space-y-2 text-slate-600">
-                  <li>Detect custom layout preferences and preserve visual styles.</li>
-                  <li>Gather aggregated browser performance data to improve page load speed.</li>
-                  <li>Assess user traffic routing paths to ensure stable performance of digital assets.</li>
+                  <li>Remember user preferences, session progress, and multi-step assessment data.</li>
+                  <li>Measure website speed, stability, and page interaction performance.</li>
+                  <li>Analyze aggregated visitor analytics and improve healthcare content delivery.</li>
                 </ul>
-                <p>
-                  You can configure your browser to reject some or all cookies. However, disabling cookies might prevent certain interactive elements of our platform from functioning correctly.
+                <p className="text-slate-600">
+                  You can control or disable cookie preferences through your individual browser settings. Please note that disabling certain essential cookies may affect the interactivity or form submission functions of the website.
                 </p>
               </div>
             </div>
@@ -191,90 +192,118 @@ export default function PrivacyPolicy() {
                   <Database size={20} />
                 </div>
                 <div>
-                  <h2 className="text-2xl font-display font-bold text-slate-900">5. Third-Party Integrations</h2>
-                  <p className="text-slate-500 text-sm mt-1">External services used to safely handle submissions</p>
+                  <h2 className="text-2xl font-display font-bold text-slate-900">5. Third-Party Services</h2>
+                  <p className="text-slate-500 text-sm mt-1">Trusted external service providers supporting our operational infrastructure</p>
                 </div>
               </div>
-              <div className="pl-14 space-y-4">
+              <div className="pl-0 sm:pl-14 space-y-4">
                 <p>
-                  We utilize third-party systems to operate our growth platform safely and send pre-filled booking notifications:
+                  To provide smooth digital interactions, secure data handling, and direct communication, we partner with reliable third-party infrastructure services:
                 </p>
                 <ul className="list-disc pl-5 space-y-2 text-slate-600">
-                  <li><strong>Supabase:</strong> For cloud database management under safe enterprise-level physical and logical storage parameters.</li>
-                  <li><strong>WhatsApp (Meta Platforms, Inc.):</strong> For directing users to start instant conversations with our executive consulting team.</li>
-                  <li><strong>IP Analytics (Ipify):</strong> For validating real, unique user request sources to mitigate database denial-of-service spam.</li>
+                  <li><strong>Database & Cloud Hosting Providers:</strong> Enterprise cloud databases (e.g., Supabase) that comply with strict data protection and physical facility standards.</li>
+                  <li><strong>Communication & Messaging Platforms:</strong> WhatsApp Business API and Meta Platforms for direct messaging initiation requested by the user.</li>
+                  <li><strong>Web Analytics & Tracking:</strong> Secure analytics tools (such as Meta Pixel and Google Tag Manager) to evaluate campaign effectiveness and optimize user experience.</li>
                 </ul>
-                <p>
-                  We do not sell, rent, or lease our client lists or user data records to third-party commercial marketing directories under any circumstances.
+                <p className="text-slate-600">
+                  These third-party providers are governed by their respective privacy policies and are bound by strict contractual obligations to use data solely for the designated service execution.
                 </p>
               </div>
             </div>
 
-            {/* 6. User Rights & Data Control */}
+            {/* 6. Data Sharing */}
+            <div className="border-t border-slate-100 pt-8">
+              <div className="flex items-start gap-4 mb-4">
+                <div className="w-10 h-10 bg-teal-50 text-teal-600 rounded-xl flex items-center justify-center shrink-0">
+                  <UserCheck size={20} />
+                </div>
+                <div>
+                  <h2 className="text-2xl font-display font-bold text-slate-900">6. Data Sharing & Disclosure</h2>
+                  <p className="text-slate-500 text-sm mt-1">Our strict policy against data commercialization and unauthorized distribution</p>
+                </div>
+              </div>
+              <div className="pl-0 sm:pl-14 space-y-4">
+                <p className="font-semibold text-slate-800">
+                  We do not sell, rent, trade, or commercialize your personal information or clinical hospital data under any circumstances.
+                </p>
+                <p>
+                  Information may only be shared under the following strictly defined conditions:
+                </p>
+                <ul className="list-disc pl-5 space-y-2 text-slate-600">
+                  <li><strong>Corporate Affiliate & Parent Company:</strong> Data may be accessed within our parent company, <strong>Sulegai Mobile Apps Private Limited</strong>, for authorized corporate oversight, technology administration, and shared operational support.</li>
+                  <li><strong>Service Vendors:</strong> Verified contractors and technology vendors who operate under non-disclosure and confidentiality covenants solely to provide platform services.</li>
+                  <li><strong>Legal & Regulatory Compliance:</strong> If mandated by law, court order, or governmental authorities to comply with legitimate judicial proceedings or protect the safety and rights of Acquire OPD.</li>
+                </ul>
+              </div>
+            </div>
+
+            {/* 7. User Rights */}
             <div className="border-t border-slate-100 pt-8">
               <div className="flex items-start gap-4 mb-4">
                 <div className="w-10 h-10 bg-purple-50 text-purple-600 rounded-xl flex items-center justify-center shrink-0">
                   <UserCheck size={20} />
                 </div>
                 <div>
-                  <h2 className="text-2xl font-display font-bold text-slate-900">6. Your Rights & Data Ownership</h2>
-                  <p className="text-slate-500 text-sm mt-1">Control your digital footprint and database records</p>
+                  <h2 className="text-2xl font-display font-bold text-slate-900">7. User Rights</h2>
+                  <p className="text-slate-500 text-sm mt-1">Your statutory control over your personal and professional records</p>
                 </div>
               </div>
-              <div className="pl-14 space-y-4">
+              <div className="pl-0 sm:pl-14 space-y-4">
                 <p>
-                  In compliance with global data protection protocols and India's Digital Personal Data Protection (DPDP) Act, you have the following rights over your records:
+                  In accordance with applicable data protection regulations and the Digital Personal Data Protection (DPDP) framework, you hold several key rights:
                 </p>
                 <ul className="list-disc pl-5 space-y-2 text-slate-600">
-                  <li><strong>Right to Access:</strong> You can query us to request copies of your registered personal or clinical details saved in our systems.</li>
-                  <li><strong>Right to Rectification:</strong> You can ask us to correct or update any outdated or incorrect contact details.</li>
-                  <li><strong>Right to Erasure (Right to be Forgotten):</strong> You can request that we permanently delete your name and clinical audit submissions from our database.</li>
-                  <li><strong>Withdraw Consent:</strong> You can withdraw consent for any future email newsletters or audit reviews.</li>
+                  <li><strong>Right to Access:</strong> You can request a summary of the personal and facility data stored in our records.</li>
+                  <li><strong>Right to Correction:</strong> You may request the update or rectification of any inaccurate, misleading, or outdated information.</li>
+                  <li><strong>Right to Erasure:</strong> You can request the permanent deletion of your contact records and clinical audit submissions, subject to statutory retention requirements.</li>
+                  <li><strong>Right to Withdraw Consent:</strong> You may revoke consent for future marketing or consultative communications at any time.</li>
                 </ul>
-                <p>
-                  To exercise any of these rights, please draft a request letter to <span className="text-primary-600 font-medium">acquireopd@gmail.com</span>.
+                <p className="text-slate-600">
+                  To exercise any of these rights, please write to our privacy officer at <a href="mailto:acquireopd@gmail.com" className="text-primary-600 font-semibold hover:underline">acquireopd@gmail.com</a>.
                 </p>
               </div>
             </div>
 
-            {/* 7. Governing Law and Updates */}
+            {/* 8. Contact Information */}
+            <div className="border-t border-slate-100 pt-8 bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-200">
+              <div className="flex flex-col sm:flex-row items-start gap-4">
+                <div className="w-12 h-12 bg-primary-600 text-white rounded-2xl flex items-center justify-center shrink-0 shadow-lg shadow-primary-600/20">
+                  <Mail size={24} />
+                </div>
+                <div className="space-y-3">
+                  <h2 className="text-2xl font-display font-bold text-slate-900">8. Contact Information</h2>
+                  <p className="text-slate-600">
+                    If you have questions, feedback, or concerns regarding this Privacy Policy or how your data is handled, please reach out to our team:
+                  </p>
+                  <div className="space-y-2 text-slate-700 text-sm sm:text-base">
+                    <p><strong>Brand:</strong> Acquire OPD</p>
+                    <p><strong>Parent Company:</strong> Sulegai Mobile Apps Private Limited</p>
+                    <p><strong>Corporate Address:</strong> No. 745, 10th Main Rd, 3rd Block, 3rd Stage, Basaveshwar Nagar, Bengaluru, Karnataka 560079</p>
+                    <p><strong>Email:</strong> <a href="mailto:acquireopd@gmail.com" className="text-primary-600 hover:underline font-medium">acquireopd@gmail.com</a></p>
+                    <p><strong>Phone / WhatsApp:</strong> <a href="tel:+919429693887" className="text-slate-800 hover:text-primary-600 font-medium">+91 94296 93887</a></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* 9. Policy Updates */}
             <div className="border-t border-slate-100 pt-8">
               <div className="flex items-start gap-4 mb-4">
                 <div className="w-10 h-10 bg-rose-50 text-rose-600 rounded-xl flex items-center justify-center shrink-0">
                   <RefreshCw size={20} />
                 </div>
                 <div>
-                  <h2 className="text-2xl font-display font-bold text-slate-900">7. Governing Law & Updates</h2>
-                  <p className="text-slate-500 text-sm mt-1">Legal jurisdiction and administrative policy modifications</p>
+                  <h2 className="text-2xl font-display font-bold text-slate-900">9. Policy Updates</h2>
+                  <p className="text-slate-500 text-sm mt-1">Changes and revisions to this Privacy Policy</p>
                 </div>
               </div>
-              <div className="pl-14 space-y-4">
+              <div className="pl-0 sm:pl-14 space-y-4">
                 <p>
-                  This Privacy Policy is governed exclusively by the federal laws of the Republic of India. Any litigation, dispute, or discrepancy arising from this policy shall fall within the exclusive jurisdiction of the competent courts of Bengaluru, Karnataka, India.
+                  We reserve the right to periodically review and update this Privacy Policy to reflect advancements in our technology, adjustments in our consulting offerings, or updates in legal statutes.
                 </p>
                 <p>
-                  We reserve the right to modify or replace this Privacy Policy at any time. When updates are published, we will adjust the "Last Updated" date located at the top of this document. We recommend visiting this page periodically to remain informed about our storage and security practices.
+                  Whenever changes are implemented, we will revise the &quot;Last Updated&quot; date at the top of this page. Your continued use of the Acquire OPD platform following such updates constitutes acknowledgment and acceptance of the revised Privacy Policy.
                 </p>
-              </div>
-            </div>
-
-            {/* 8. Contact Information */}
-            <div className="border-t border-slate-100 pt-8 bg-slate-50 p-8 rounded-3xl border border-slate-100">
-              <div className="flex items-start gap-4">
-                <div className="w-12 h-12 bg-primary-600 text-white rounded-2xl flex items-center justify-center shrink-0 shadow-lg shadow-primary-600/20">
-                  <Mail size={24} />
-                </div>
-                <div>
-                  <h2 className="text-2xl font-display font-bold text-slate-900 mb-2">8. Privacy Concerns & Inquiries</h2>
-                  <p className="text-slate-600 mb-4">
-                    If you have questions about how we handle user data or want to request a complete removal of your records, please contact our team:
-                  </p>
-                  <div className="space-y-2 text-slate-700">
-                    <p><strong>Email:</strong> <a href="mailto:acquireopd@gmail.com" className="text-primary-600 hover:underline font-medium">acquireopd@gmail.com</a></p>
-                    <p><strong>Phone / WhatsApp:</strong> +91 94296 93887</p>
-                    <p><strong>Address:</strong> Acquire OPD, 1704, 17th Cross Rd, Govindaraja Nagar Ward, MC Layout, Vijayanagar, Bengaluru, Karnataka 560040</p>
-                  </div>
-                </div>
               </div>
             </div>
 
