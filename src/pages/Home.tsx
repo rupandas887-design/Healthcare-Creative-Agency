@@ -314,30 +314,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Trusted By Section */}
-      <section className="py-10 border-y border-slate-200 bg-white overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6">
-          <p className="text-center text-sm font-semibold text-slate-500 tracking-wider uppercase">Trusted by 100+ Leading Hospitals</p>
-        </div>
-        <div className="flex whitespace-nowrap opacity-60 hover:opacity-100 transition-opacity duration-500">
-          <motion.div 
-            animate={{ x: ["0%", "-50%"] }}
-            transition={{ repeat: Infinity, duration: 20, ease: "linear" }}
-            className="flex gap-16 items-center px-8"
-          >
-            {[...Array(2)].map((_, j) => (
-              <div key={j} className="flex gap-16 items-center">
-                {['Lux Hospitals', 'Himas Hospital', 'Hip & Knee Clinic', 'Gutcare Clinics', 'Sri Srinivasa Clinic'].map((name, i) => (
-                  <div key={i} className="flex items-center gap-2 text-2xl font-display font-bold text-slate-400">
-                    <Building2 size={28} />
-                    {name}
-                  </div>
-                ))}
-              </div>
-            ))}
-          </motion.div>
-        </div>
-      </section>
 
       {/* What We Do */}
       <section className="py-24 lg:py-32 bg-slate-50 relative">
